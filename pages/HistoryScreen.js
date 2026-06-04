@@ -24,7 +24,7 @@ export default function HistoryScreen({ navigation }) {
   const [isLastPage, setIsLastPage] = useState(false);
 
   // GANTI DENGAN IP LAPTOP MASING-MASING
-  const BASE_URL = "http://192.168.1.12:8080/api/presensi";
+  const BASE_URL = "http://10.1.13.81:8080/api/presensi";
 
   // FUNGSI GET API DENGAN PAGINATION
   const fetchAttendanceData = async (targetPage = 0) => {

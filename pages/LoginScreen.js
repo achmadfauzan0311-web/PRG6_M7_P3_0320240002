@@ -3,7 +3,7 @@ import { View, TextInput, Button, Alert } from "react-native";
 import axios from "axios";
 import { AuthContext } from "../context/AuthContext";
 
-const BASE_URL = "http://192.168.1.12:8080/api/user";
+const BASE_URL = "http://10.1.13.81:8080/api/user";
 
 export default function LoginScreen() {
   const { login } = useContext(AuthContext);

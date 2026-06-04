@@ -116,7 +116,7 @@ Lanjutkan Presensi (Check In)?`,
   const noteInputRef = useRef(null);
 
   // Ganti dengan IP laptop Anda, jangan pakai localhost
-  const BASE_URL = "http://192.168.1.12:8080/api/presensi";
+  const BASE_URL = "http://10.1.13.81:8080/api/presensi";
 
   const attendanceStats = useMemo(() => {
     return { totalPresent: 12, totalAbsent: 2 };
